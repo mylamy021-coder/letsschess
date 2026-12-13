@@ -1,0 +1,6 @@
+{"id":"queens-gambit","title":"Queen's Gambit","category":"Closed Games","level":"Beginner","side":"w",
+"summary":"White offers the c4 pawn to pull Black away from the centre. It is sound: White can normally regain it.",
+"ideas":["Pressure d5.","If Black takes on c4, build the centre and recover the pawn."],
+"mistakes":["As Black, trying to hold the c4 pawn at any cost."],
+"line":[["d4","Takes the centre."],["d5","Black matches it."],["c4","Offers a wing pawn to challenge d5."],["e6","Declines and supports d5."],["Nc3","Adds pressure on d5."],["Nf6","Defends d5."],["Bg5","Pins the f6 knight."],["Be7","Breaks the pin."]],
+"variations":[{"name":"Accepted","line":[["d4","Centre."],["d5","Centre."],["c4","The gambit."],["dxc4","Black accepts."],["Nf3","Stops an early e5."],["Nf6","Develops."],["e3","Prepares Bxc4."],["e6","Opens the bishop."],["Bxc4","White regains the pawn."]]}]}

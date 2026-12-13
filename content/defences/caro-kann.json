@@ -1,0 +1,5 @@
+{"id":"caro-kann","title":"Caro-Kann Defence","category":"Semi-Open Games","level":"Beginner","side":"b",
+"summary":"Support ...d5 with c6 and keep a sound pawn structure.",
+"ideas":["Challenge e4 with d5.","Develop the light-squared bishop before playing e6."],
+"mistakes":["Playing e6 too early and shutting in the c8 bishop."],
+"line":[["e4","White takes the centre."],["c6","Prepares d5."],["d4","Builds a pawn pair."],["d5","Hits e4."],["Nc3","Defends e4."],["dxe4","Releases the tension."],["Nxe4","Recaptures."],["Bf5","Develops the bishop actively."],["Ng3","Attacks the bishop."],["Bg6","Keeps it safe."]]}

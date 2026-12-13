@@ -1,0 +1,4 @@
+{"name":"chess-academy","version":"0.1.0","private":true,"type":"module",
+"scripts":{"validate":"node scripts/validate.mjs","engine":"node scripts/copy-engine.mjs","dev":"npm run engine && vite","build":"npm run validate && npm run engine && vite build"},
+"dependencies":{"chess.js":"1.0.0","@capacitor/core":"6.2.0","@capacitor/android":"6.2.0","@capacitor/app":"6.0.2"},
+"devDependencies":{"vite":"5.4.11","@capacitor/cli":"6.2.0","stockfish":"16.0.0"}}

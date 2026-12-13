@@ -1,0 +1,6 @@
+{"id":"italian","title":"Italian Game","category":"Open Games","level":"Beginner","side":"w",
+"summary":"Develop quickly and aim the bishop at f7.",
+"ideas":["Control the centre with e4, then c3 and d4 or a slower d3.","Castle early."],
+"mistakes":["Attacking f7 before developing.","Moving the queen out early."],
+"line":[["e4","Takes central space."],["e5","Black matches it."],["Nf3","Attacks e5."],["Nc6","Defends e5."],["Bc4","Eyes f7."],["Bc5","Eyes f2."],["c3","Prepares d4."],["Nf6","Attacks e4."],["d3","Defends e4 calmly."]],
+"variations":[{"name":"Two Knights Defence","line":[["e4","Centre."],["e5","Centre."],["Nf3","Attacks e5."],["Nc6","Defends."],["Bc4","Eyes f7."],["Nf6","Counterattacks e4."],["d3","Solid defence of e4."]]}]}
